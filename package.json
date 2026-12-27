@@ -12,7 +12,7 @@
     "transpile": "tsc --project ./test"
   },
   "author": "idealclover <idealclover@163.com> & fengkx <liangkx8237@gmail.com>",
-  "license": "MIT OR Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@cloudflare/workers-types": "^1.0.1",
     "@types/chai": "^4.2.11",

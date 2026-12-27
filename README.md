@@ -42,4 +42,4 @@ Inspired by [yyx990803/starz](https://github.com/yyx990803/starz).
 
 Thanks for strong support by [fengkx](https://github.com/fengkx)!
 
-MIT LICENSE. Have fun.
+[MITNC-1.0](./LICENSE) applies only to idealclover’s original contributions. The original work by fengkx and contributions by others retain their prior terms. See the [third-party notices](./THIRD-PARTY-NOTICES.md).
